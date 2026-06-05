@@ -17,8 +17,8 @@ Uma SPA **React 18** com estética de *mission control* futurista: cockpit com i
 
 | | |
 |---|---|
-| 🌐 **Aplicação (deploy)** | _https://SEU-PROJETO.vercel.app_ ← _atualizar após o deploy_ |
-| 💻 **Repositório GitHub** | _https://github.com/SEU-USUARIO/dragon-telemetry-dashboard_ ← _atualizar_ |
+| 🌐 **Aplicação (deploy)** | **https://dragontelemetry.vercel.app** |
+| 💻 **Repositório GitHub** | **https://github.com/cauabackend/-DRAGONTELEMETRY** |
 
 ---
 
