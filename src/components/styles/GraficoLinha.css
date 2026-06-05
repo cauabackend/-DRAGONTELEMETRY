@@ -1,0 +1,45 @@
+/* GraficoLinha — estilos */
+
+.grafico__area {
+    width: 100%;
+}
+
+/* Tooltip customizado */
+.grafico__tooltip {
+    background: var(--cor-fundo-elev-2);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-md);
+    padding: var(--esp-3) var(--esp-4);
+    box-shadow: var(--sombra-lg);
+    min-width: 180px;
+}
+
+.grafico__tooltip-hora {
+    font-size: var(--texto-xs);
+    color: var(--texto-terciario);
+    margin-bottom: var(--esp-2);
+    border-bottom: 1px solid var(--cor-borda-suave);
+    padding-bottom: var(--esp-2);
+}
+
+.grafico__tooltip-linha {
+    display: flex;
+    align-items: center;
+    gap: var(--esp-2);
+    margin: var(--esp-1) 0;
+    font-size: var(--texto-sm);
+    color: var(--texto-secundario);
+}
+
+.grafico__tooltip-cor {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    flex-shrink: 0;
+}
+
+.grafico__tooltip-nome { flex: 1; }
+.grafico__tooltip-linha strong { color: var(--texto-primario); }
+
+/* Garante área de toque/legibilidade da legenda do Recharts */
+.grafico .recharts-legend-item { margin-right: var(--esp-4) !important; }
