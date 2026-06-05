@@ -1,0 +1,346 @@
+/* =====================================================================
+   IntroIgnicao — abertura airlock + fly-through cósmico.
+   ===================================================================== */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    overflow: hidden;
+    background: #05070f;
+    will-change: opacity, transform;
+}
+
+/* Tremor de câmera */
+.intro--tremor-leve { animation: tremor 0.18s linear infinite; }
+.intro--tremor-medio { animation: tremor 0.12s linear infinite; }
+.intro--tremor-forte { animation: tremor 0.07s linear infinite; }
+@keyframes tremor {
+    0% { transform: translate(0, 0); }
+    25% { transform: translate(-2px, 1px); }
+    50% { transform: translate(2px, -1px); }
+    75% { transform: translate(-1px, -2px); }
+    100% { transform: translate(1px, 2px); }
+}
+
+/* ---- Camada do espaço (atrás das comportas) ---- */
+.intro__espaco {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 50% 50%, #0a1733 0%, #05070f 70%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Deriva lenta quando o espaço é revelado */
+.intro__espaco--ativo { animation: intro-deriva 8s ease-out forwards; }
+@keyframes intro-deriva {
+    0% { transform: scale(1.04); }
+    100% { transform: scale(1); }
+}
+
+/* Brilho dos motores subindo da base */
+.intro__motores {
+    position: absolute;
+    left: 50%;
+    bottom: -10%;
+    width: 60vmin;
+    height: 50vmin;
+    transform: translateX(-50%);
+    transform-origin: bottom center;
+    background: radial-gradient(ellipse at 50% 100%, rgba(220, 240, 255, 0.6), rgba(0, 160, 255, 0.25) 40%, transparent 72%);
+    filter: blur(22px);
+    opacity: 0;
+    z-index: 1;
+}
+
+/* Contagem regressiva — número limpo + anel que esvazia */
+.intro__contagem {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 6;
+    width: clamp(160px, 34vw, 260px);
+    height: clamp(160px, 34vw, 260px);
+    display: grid;
+    place-items: center;
+}
+.intro__ring {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+.intro__ring-trilho {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.08);
+    stroke-width: 2;
+}
+.intro__ring-arco {
+    fill: none;
+    stroke: var(--cor-acento);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    filter: drop-shadow(0 0 6px rgba(0, 212, 255, 0.7));
+}
+.intro__contagem-num {
+    font-family: var(--fonte-display);
+    font-size: clamp(5rem, 18vw, 9rem);
+    font-weight: 600;
+    line-height: 1;
+    color: var(--texto-primario);
+    text-shadow: 0 0 30px rgba(0, 212, 255, 0.45);
+    font-variant-numeric: tabular-nums;
+}
+
+/* IGNITION — label limpo + anéis de choque + flash */
+.intro__label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 7;
+    font-family: var(--fonte-display);
+    font-size: clamp(1.8rem, 7vw, 3.4rem);
+    font-weight: 600;
+    letter-spacing: 0.32em;
+    color: #fff;
+    text-shadow: 0 0 24px rgba(0, 212, 255, 0.7), 0 0 48px rgba(0, 212, 255, 0.35);
+    white-space: nowrap;
+}
+.intro__shockwave {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 60vmax;
+    height: 60vmax;
+    transform: translate(-50%, -50%);
+    z-index: 6;
+    border-radius: 50%;
+    border: 2px solid rgba(0, 212, 255, 0.7);
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.4), inset 0 0 30px rgba(0, 212, 255, 0.25);
+    pointer-events: none;
+}
+.intro__flash-core {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44vmax;
+    height: 44vmax;
+    transform: translate(-50%, -50%);
+    z-index: 6;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ffffff, rgba(0, 212, 255, 0.5) 35%, transparent 70%);
+    filter: blur(4px);
+    pointer-events: none;
+}
+
+/* Clarão final (chegada) */
+.intro__flash {
+    position: absolute;
+    inset: 0;
+    z-index: 8;
+    pointer-events: none;
+    background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.95), rgba(0, 212, 255, 0.4) 45%, transparent 80%);
+}
+.intro__flash--branco {
+    background: radial-gradient(circle at 50% 50%, #ffffff, rgba(0, 212, 255, 0.45) 45%, transparent 80%);
+}
+
+/* Warp — estrelas em velocidade (linhas radiais a partir do centro) */
+.intro__warp {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+}
+.intro__warp-eixo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 1px;
+    height: 1px;
+    transform-origin: left center;
+}
+.intro__warp-linha {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 2px;
+    transform-origin: left center;
+    background: linear-gradient(90deg, rgba(0, 212, 255, 0), rgba(180, 235, 255, 0.95));
+    border-radius: 2px;
+    box-shadow: 0 0 8px rgba(0, 212, 255, 0.6);
+}
+
+/* Planeta do fly-through */
+.intro__planeta {
+    position: absolute;
+    right: 8%;
+    bottom: 6%;
+    width: 38vmin;
+    height: 38vmin;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #2a3a6a, #101a36 60%, #050a18 100%);
+    box-shadow:
+        inset -24px -16px 50px rgba(0, 0, 0, 0.7),
+        inset 18px 14px 44px rgba(0, 212, 255, 0.14),
+        0 0 80px rgba(0, 132, 255, 0.3);
+    will-change: transform, opacity;
+}
+
+/* Título emergindo no warp */
+.intro__titulo-warp {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--esp-3);
+    text-align: center;
+}
+.intro__logo-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    color: var(--cor-acento);
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.2), transparent 70%);
+    clip-path: polygon(25% 4%, 75% 4%, 100% 50%, 75% 96%, 25% 96%, 0% 50%);
+    box-shadow: var(--glow-acento);
+}
+.intro__titulo-texto {
+    font-family: var(--fonte-display);
+    font-size: clamp(1.6rem, 6vw, 3rem);
+    font-weight: 900;
+    letter-spacing: 0.06em;
+    color: var(--texto-primario);
+    text-shadow: var(--texto-glow-acento);
+}
+.intro__titulo-texto strong { color: var(--cor-acento); }
+.intro__titulo-id {
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    color: var(--cor-acento);
+    opacity: 0.85;
+}
+
+/* ---- Comportas (airlock) ---- */
+.intro__porta {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 50.5%;
+    z-index: 5;
+    background:
+        repeating-linear-gradient(180deg, #11151f 0px, #11151f 38px, #0d111a 38px, #0d111a 40px),
+        linear-gradient(90deg, #0c1018, #161c28);
+    will-change: transform;
+}
+.intro__porta--esq { left: 0; border-right: 1px solid rgba(0, 212, 255, 0.25); }
+.intro__porta--dir { right: 0; border-left: 1px solid rgba(0, 212, 255, 0.25); }
+
+/* Detalhe metálico diagonal */
+.intro__porta-detalhe {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(135deg, transparent 46%, rgba(0, 212, 255, 0.05) 50%, transparent 54%),
+        radial-gradient(circle at 80% 30%, rgba(0, 212, 255, 0.06), transparent 40%);
+}
+.intro__porta--esq .intro__porta-detalhe::after,
+.intro__porta--dir .intro__porta-detalhe::after {
+    content: 'DRG-2';
+    position: absolute;
+    bottom: 40px;
+    font-family: var(--fonte-mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    color: rgba(0, 212, 255, 0.3);
+}
+.intro__porta--esq .intro__porta-detalhe::after { right: 30px; }
+.intro__porta--dir .intro__porta-detalhe::after { left: 30px; content: 'GS-2026'; }
+
+/* Luz na junta central */
+.intro__porta-junta {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(180deg, transparent, var(--cor-acento), transparent);
+    box-shadow: 0 0 18px rgba(0, 212, 255, 0.8);
+    animation: junta-pulsar 1.4s ease-in-out infinite;
+}
+.intro__porta--esq .intro__porta-junta { right: 0; }
+.intro__porta--dir .intro__porta-junta { left: 0; }
+@keyframes junta-pulsar {
+    0%, 100% { opacity: 0.7; }
+    50% { opacity: 1; }
+}
+
+/* ---- BOOT (sobre as portas fechadas) ---- */
+.intro__boot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 6;
+    width: min(440px, 86vw);
+    padding: var(--esp-5);
+    text-align: left;
+}
+.intro__boot-cab {
+    display: block;
+    font-size: 0.72rem;
+    letter-spacing: 0.22em;
+    color: var(--cor-acento);
+    margin-bottom: var(--esp-4);
+    text-align: center;
+}
+.intro__boot-linhas { display: flex; flex-direction: column; gap: var(--esp-2); }
+.intro__boot-linhas li {
+    font-size: 0.8rem;
+    color: var(--cor-sucesso);
+    letter-spacing: 0.04em;
+}
+.intro__boot-barra {
+    margin-top: var(--esp-4);
+    height: 4px;
+    border-radius: var(--raio-full);
+    background: rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+}
+.intro__boot-barra span {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, var(--cor-acento), var(--cor-sucesso));
+    box-shadow: var(--glow-acento);
+}
+
+/* ---- Pular ---- */
+.intro__pular {
+    position: absolute;
+    bottom: var(--esp-6);
+    right: var(--esp-6);
+    z-index: 9;
+    padding: var(--esp-2) var(--esp-4);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-full);
+    color: var(--texto-secundario);
+    font-family: var(--fonte-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    background: rgba(5, 7, 15, 0.5);
+    transition: all 0.15s ease;
+}
+.intro__pular:hover { color: var(--texto-primario); border-color: var(--cor-acento); }
+
+@media (prefers-reduced-motion: reduce) {
+    .intro__porta-junta { animation: none; }
+}
