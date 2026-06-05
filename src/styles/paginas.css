@@ -1,0 +1,142 @@
+/* =====================================================================
+   Estilos das páginas (Histórico, Relatórios, Configurações).
+   ===================================================================== */
+
+/* ---- Filtros (chips) ---- */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--esp-2);
+    margin-bottom: var(--esp-5);
+}
+
+.filtro-chip {
+    padding: var(--esp-2) var(--esp-4);
+    min-height: 40px;
+    border-radius: var(--raio-full);
+    border: 1px solid var(--cor-borda);
+    color: var(--texto-secundario);
+    font-size: var(--texto-sm);
+    font-weight: var(--peso-medio);
+    transition: all 0.15s ease;
+}
+.filtro-chip:hover { border-color: var(--cor-acento); color: var(--texto-primario); }
+.filtro-chip--ativo {
+    background: var(--cor-acento);
+    border-color: var(--cor-acento);
+    color: var(--texto-invertido);
+    font-weight: var(--peso-semi);
+}
+
+/* ---- Tabela ---- */
+.tabela-wrapper { overflow-x: auto; padding: 0; }
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 640px;
+}
+
+.tabela thead th {
+    text-align: left;
+    padding: var(--esp-4);
+    font-size: var(--texto-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--texto-terciario);
+    border-bottom: 1px solid var(--cor-borda);
+    position: sticky;
+    top: 0;
+    background: var(--cor-fundo-elev-1);
+}
+
+.tabela tbody td {
+    padding: var(--esp-3) var(--esp-4);
+    font-size: var(--texto-sm);
+    color: var(--texto-secundario);
+    border-bottom: 1px solid var(--cor-borda-suave);
+}
+
+.tabela tbody tr { transition: background 0.12s ease; }
+.tabela tbody tr:nth-child(even) td { background: rgba(255, 255, 255, 0.015); }
+.tabela tbody tr:hover td { background: rgba(0, 212, 255, 0.06); }
+.tabela tbody td:first-child { color: var(--texto-terciario); }
+
+/* Fade leve ao trocar de filtro (sem custo por linha) */
+.tabela__corpo { animation: tabela-fade 0.3s ease; }
+@keyframes tabela-fade { from { opacity: 0; } to { opacity: 1; } }
+
+.celula--critico { color: var(--cor-critico) !important; font-weight: var(--peso-semi); text-shadow: 0 0 10px rgba(255, 51, 51, 0.3); }
+.celula--alerta { color: var(--cor-alerta) !important; font-weight: var(--peso-semi); }
+
+/* ---- Cards de relatório ---- */
+.relatorio-card__titulo {
+    font-size: var(--texto-md);
+    color: var(--texto-secundario);
+    margin-bottom: var(--esp-4);
+}
+
+.relatorio-card__grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--esp-3);
+}
+.relatorio-card__grade > div { display: flex; flex-direction: column; gap: 2px; }
+
+.relatorio-card__rotulo {
+    font-size: var(--texto-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--texto-terciario);
+}
+.relatorio-card__grade strong { font-size: var(--texto-md); color: var(--texto-primario); }
+
+.relatorio-card__rodape { margin-top: var(--esp-4); }
+
+/* ---- Configurações ---- */
+.config-linha {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--esp-4);
+    padding: var(--esp-4) 0;
+    border-bottom: 1px solid var(--cor-borda-suave);
+}
+.config-linha:last-child { border-bottom: none; }
+.config-desc { font-size: var(--texto-sm); color: var(--texto-terciario); margin-top: 2px; }
+
+.config-limiares { display: flex; flex-direction: column; gap: var(--esp-3); }
+.config-limiar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--esp-2);
+    padding: var(--esp-3);
+    background: var(--cor-fundo-elev-2);
+    border-radius: var(--raio-md);
+}
+.config-limiar__nome { font-weight: var(--peso-semi); color: var(--texto-primario); }
+.config-limiar__regra { font-size: var(--texto-sm); color: var(--texto-terciario); font-family: var(--fonte-mono); }
+
+/* ---- Interruptor (switch) ---- */
+.switch {
+    width: 52px;
+    height: 30px;
+    border-radius: var(--raio-full);
+    background: var(--cor-borda);
+    padding: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    transition: background 0.2s ease;
+}
+.switch--ligado { background: var(--cor-sucesso); justify-content: flex-end; }
+.switch__bolinha {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: var(--sombra-sm);
+}
