@@ -1,0 +1,422 @@
+[
+    {
+        "id": 1,
+        "timestamp": "2024-06-02T10:00:00.000Z",
+        "temperature": 24,
+        "pressure": 100.4,
+        "velocity": 7776
+    },
+    {
+        "id": 2,
+        "timestamp": "2024-06-02T10:00:02.000Z",
+        "temperature": 26.2,
+        "pressure": 101.1,
+        "velocity": 7803
+    },
+    {
+        "id": 3,
+        "timestamp": "2024-06-02T10:00:04.000Z",
+        "temperature": 28.3,
+        "pressure": 101.8,
+        "velocity": 7829
+    },
+    {
+        "id": 4,
+        "timestamp": "2024-06-02T10:00:06.000Z",
+        "temperature": 27.4,
+        "pressure": 102.4,
+        "velocity": 7855
+    },
+    {
+        "id": 5,
+        "timestamp": "2024-06-02T10:00:08.000Z",
+        "temperature": 29.3,
+        "pressure": 101.5,
+        "velocity": 7880
+    },
+    {
+        "id": 6,
+        "timestamp": "2024-06-02T10:00:10.000Z",
+        "temperature": 31,
+        "pressure": 106.6,
+        "velocity": 7843
+    },
+    {
+        "id": 7,
+        "timestamp": "2024-06-02T10:00:12.000Z",
+        "temperature": 29.6,
+        "pressure": 102.7,
+        "velocity": 7864
+    },
+    {
+        "id": 8,
+        "timestamp": "2024-06-02T10:00:14.000Z",
+        "temperature": 30.9,
+        "pressure": 103.3,
+        "velocity": 7883
+    },
+    {
+        "id": 9,
+        "timestamp": "2024-06-02T10:00:16.000Z",
+        "temperature": 32,
+        "pressure": 102.2,
+        "velocity": 7450
+    },
+    {
+        "id": 10,
+        "timestamp": "2024-06-02T10:00:18.000Z",
+        "temperature": 29.8,
+        "pressure": 102.7,
+        "velocity": 7914
+    },
+    {
+        "id": 11,
+        "timestamp": "2024-06-02T10:00:20.000Z",
+        "temperature": 30.5,
+        "pressure": 103.2,
+        "velocity": 7866
+    },
+    {
+        "id": 12,
+        "timestamp": "2024-06-02T10:00:22.000Z",
+        "temperature": 85.4,
+        "pressure": 103.6,
+        "velocity": 7875
+    },
+    {
+        "id": 13,
+        "timestamp": "2024-06-02T10:00:24.000Z",
+        "temperature": 82,
+        "pressure": 102.4,
+        "velocity": 7882
+    },
+    {
+        "id": 14,
+        "timestamp": "2024-06-02T10:00:26.000Z",
+        "temperature": 28.1,
+        "pressure": 102.7,
+        "velocity": 7886
+    },
+    {
+        "id": 15,
+        "timestamp": "2024-06-02T10:00:28.000Z",
+        "temperature": 28,
+        "pressure": 103,
+        "velocity": 7889
+    },
+    {
+        "id": 16,
+        "timestamp": "2024-06-02T10:00:30.000Z",
+        "temperature": 24.8,
+        "pressure": 103.3,
+        "velocity": 7830
+    },
+    {
+        "id": 17,
+        "timestamp": "2024-06-02T10:00:32.000Z",
+        "temperature": 24.6,
+        "pressure": 101.9,
+        "velocity": 7829
+    },
+    {
+        "id": 18,
+        "timestamp": "2024-06-02T10:00:34.000Z",
+        "temperature": 24.5,
+        "pressure": 102.1,
+        "velocity": 7827
+    },
+    {
+        "id": 19,
+        "timestamp": "2024-06-02T10:00:36.000Z",
+        "temperature": 21.3,
+        "pressure": 102.3,
+        "velocity": 7825
+    },
+    {
+        "id": 20,
+        "timestamp": "2024-06-02T10:00:38.000Z",
+        "temperature": 21.3,
+        "pressure": 106.6,
+        "velocity": 7822
+    },
+    {
+        "id": 21,
+        "timestamp": "2024-06-02T10:00:40.000Z",
+        "temperature": 21.5,
+        "pressure": 101,
+        "velocity": 7759
+    },
+    {
+        "id": 22,
+        "timestamp": "2024-06-02T10:00:42.000Z",
+        "temperature": 18.8,
+        "pressure": 101.1,
+        "velocity": 7756
+    },
+    {
+        "id": 23,
+        "timestamp": "2024-06-02T10:00:44.000Z",
+        "temperature": 19.3,
+        "pressure": 101.2,
+        "velocity": 7755
+    },
+    {
+        "id": 24,
+        "timestamp": "2024-06-02T10:00:46.000Z",
+        "temperature": 20,
+        "pressure": 101.3,
+        "velocity": 8080
+    },
+    {
+        "id": 25,
+        "timestamp": "2024-06-02T10:00:48.000Z",
+        "temperature": 18,
+        "pressure": 99.8,
+        "velocity": 7756
+    },
+    {
+        "id": 26,
+        "timestamp": "2024-06-02T10:00:50.000Z",
+        "temperature": 19.2,
+        "pressure": 100,
+        "velocity": 7699
+    },
+    {
+        "id": 27,
+        "timestamp": "2024-06-02T10:00:52.000Z",
+        "temperature": 20.7,
+        "pressure": 100.1,
+        "velocity": 7704
+    },
+    {
+        "id": 28,
+        "timestamp": "2024-06-02T10:00:54.000Z",
+        "temperature": 82,
+        "pressure": 100.3,
+        "velocity": 7712
+    },
+    {
+        "id": 29,
+        "timestamp": "2024-06-02T10:00:56.000Z",
+        "temperature": 21.2,
+        "pressure": 98.9,
+        "velocity": 7722
+    },
+    {
+        "id": 30,
+        "timestamp": "2024-06-02T10:00:58.000Z",
+        "temperature": 23.2,
+        "pressure": 99.1,
+        "velocity": 7735
+    },
+    {
+        "id": 31,
+        "timestamp": "2024-06-02T10:01:00.000Z",
+        "temperature": 22.3,
+        "pressure": 99.4,
+        "velocity": 7690
+    },
+    {
+        "id": 32,
+        "timestamp": "2024-06-02T10:01:02.000Z",
+        "temperature": 24.5,
+        "pressure": 99.7,
+        "velocity": 7707
+    },
+    {
+        "id": 33,
+        "timestamp": "2024-06-02T10:01:04.000Z",
+        "temperature": 26.7,
+        "pressure": 98.4,
+        "velocity": 7727
+    },
+    {
+        "id": 34,
+        "timestamp": "2024-06-02T10:01:06.000Z",
+        "temperature": 25.9,
+        "pressure": 106.6,
+        "velocity": 7749
+    },
+    {
+        "id": 35,
+        "timestamp": "2024-06-02T10:01:08.000Z",
+        "temperature": 28,
+        "pressure": 99.2,
+        "velocity": 7772
+    },
+    {
+        "id": 36,
+        "timestamp": "2024-06-02T10:01:10.000Z",
+        "temperature": 29.9,
+        "pressure": 99.7,
+        "velocity": 7737
+    },
+    {
+        "id": 37,
+        "timestamp": "2024-06-02T10:01:12.000Z",
+        "temperature": 28.8,
+        "pressure": 98.6,
+        "velocity": 7763
+    },
+    {
+        "id": 38,
+        "timestamp": "2024-06-02T10:01:14.000Z",
+        "temperature": 30.4,
+        "pressure": 99.1,
+        "velocity": 7790
+    },
+    {
+        "id": 39,
+        "timestamp": "2024-06-02T10:01:16.000Z",
+        "temperature": 31.8,
+        "pressure": 99.7,
+        "velocity": 7450
+    },
+    {
+        "id": 40,
+        "timestamp": "2024-06-02T10:01:18.000Z",
+        "temperature": 30,
+        "pressure": 100.3,
+        "velocity": 7843
+    },
+    {
+        "id": 41,
+        "timestamp": "2024-06-02T10:01:20.000Z",
+        "temperature": 30.9,
+        "pressure": 99.3,
+        "velocity": 7810
+    },
+    {
+        "id": 42,
+        "timestamp": "2024-06-02T10:01:22.000Z",
+        "temperature": 85.4,
+        "pressure": 100,
+        "velocity": 7835
+    },
+    {
+        "id": 43,
+        "timestamp": "2024-06-02T10:01:24.000Z",
+        "temperature": 29.1,
+        "pressure": 100.6,
+        "velocity": 7859
+    },
+    {
+        "id": 44,
+        "timestamp": "2024-06-02T10:01:26.000Z",
+        "temperature": 29.4,
+        "pressure": 101.3,
+        "velocity": 7882
+    },
+    {
+        "id": 45,
+        "timestamp": "2024-06-02T10:01:28.000Z",
+        "temperature": 29.5,
+        "pressure": 100.4,
+        "velocity": 7902
+    },
+    {
+        "id": 46,
+        "timestamp": "2024-06-02T10:01:30.000Z",
+        "temperature": 26.5,
+        "pressure": 101.1,
+        "velocity": 7860
+    },
+    {
+        "id": 47,
+        "timestamp": "2024-06-02T10:01:32.000Z",
+        "temperature": 26.3,
+        "pressure": 101.8,
+        "velocity": 7876
+    },
+    {
+        "id": 48,
+        "timestamp": "2024-06-02T10:01:34.000Z",
+        "temperature": 26.1,
+        "pressure": 102.4,
+        "velocity": 7890
+    },
+    {
+        "id": 49,
+        "timestamp": "2024-06-02T10:01:36.000Z",
+        "temperature": 23,
+        "pressure": 88,
+        "velocity": 7901
+    },
+    {
+        "id": 50,
+        "timestamp": "2024-06-02T10:01:38.000Z",
+        "temperature": 22.8,
+        "pressure": 102.1,
+        "velocity": 7910
+    },
+    {
+        "id": 51,
+        "timestamp": "2024-06-02T10:01:40.000Z",
+        "temperature": 22.7,
+        "pressure": 102.7,
+        "velocity": 7856
+    },
+    {
+        "id": 52,
+        "timestamp": "2024-06-02T10:01:42.000Z",
+        "temperature": 19.8,
+        "pressure": 103.3,
+        "velocity": 7860
+    },
+    {
+        "id": 53,
+        "timestamp": "2024-06-02T10:01:44.000Z",
+        "temperature": 20,
+        "pressure": 102.2,
+        "velocity": 7435
+    },
+    {
+        "id": 54,
+        "timestamp": "2024-06-02T10:01:46.000Z",
+        "temperature": 20.5,
+        "pressure": 102.7,
+        "velocity": 7862
+    },
+    {
+        "id": 55,
+        "timestamp": "2024-06-02T10:01:48.000Z",
+        "temperature": 18.1,
+        "pressure": 103.2,
+        "velocity": 7861
+    },
+    {
+        "id": 56,
+        "timestamp": "2024-06-02T10:01:50.000Z",
+        "temperature": 19,
+        "pressure": 103.6,
+        "velocity": 7799
+    },
+    {
+        "id": 57,
+        "timestamp": "2024-06-02T10:01:52.000Z",
+        "temperature": 20.1,
+        "pressure": 102.4,
+        "velocity": 7796
+    },
+    {
+        "id": 58,
+        "timestamp": "2024-06-02T10:01:54.000Z",
+        "temperature": 18.5,
+        "pressure": 102.7,
+        "velocity": 7793
+    },
+    {
+        "id": 59,
+        "timestamp": "2024-06-02T10:01:56.000Z",
+        "temperature": 20.1,
+        "pressure": 103,
+        "velocity": 7790
+    },
+    {
+        "id": 60,
+        "timestamp": "2024-06-02T10:01:58.000Z",
+        "temperature": 21.8,
+        "pressure": 103.3,
+        "velocity": 7788
+    }
+]
