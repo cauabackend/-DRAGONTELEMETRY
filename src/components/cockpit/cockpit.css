@@ -1,0 +1,116 @@
+/* =====================================================================
+   Instrumentos do cockpit — Radar e Medidor radial.
+   ===================================================================== */
+
+/* ---- Radar ---- */
+.radar {
+    position: relative;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0, 255, 136, 0.06), rgba(5, 12, 10, 0.5));
+    border: 1px solid rgba(0, 255, 136, 0.3);
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.radar__anel {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 255, 136, 0.18);
+}
+.radar__anel--1 { inset: 22%; }
+.radar__anel--2 { inset: 40%; }
+
+.radar__cruz {
+    position: absolute;
+    background: rgba(0, 255, 136, 0.15);
+}
+.radar__cruz--h { top: 50%; left: 0; right: 0; height: 1px; }
+.radar__cruz--v { left: 50%; top: 0; bottom: 0; width: 1px; }
+
+/* Varredura girando (setor luminoso) */
+.radar__varredura {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: conic-gradient(
+        from 0deg,
+        rgba(0, 255, 136, 0.55) 0deg,
+        rgba(0, 255, 136, 0.12) 30deg,
+        transparent 70deg,
+        transparent 360deg
+    );
+    animation: radar-girar 3s linear infinite;
+}
+
+.radar__centro {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--cor-sucesso);
+    box-shadow: var(--glow-sucesso);
+    transform: translate(-50%, -50%);
+}
+
+/* Blips (contatos) que piscam */
+.radar__blip {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--cor-sucesso);
+    box-shadow: var(--glow-sucesso);
+    opacity: 0;
+    animation: radar-blip 3s linear infinite;
+}
+.radar__blip--1 { top: 28%; left: 64%; animation-delay: 0.4s; }
+.radar__blip--2 { top: 62%; left: 38%; animation-delay: 1.6s; }
+.radar__blip--3 { top: 70%; left: 66%; animation-delay: 2.5s; }
+
+.radar--pausado .radar__varredura { animation-play-state: paused; }
+.radar--pausado .radar__blip { animation-play-state: paused; }
+
+@keyframes radar-girar { to { transform: rotate(360deg); } }
+@keyframes radar-blip {
+    0%, 100% { opacity: 0; transform: scale(0.6); }
+    8% { opacity: 1; transform: scale(1.2); }
+    30% { opacity: 0; }
+}
+
+/* ---- Medidor radial ---- */
+.medidor {
+    position: relative;
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+}
+.medidor__svg { width: 100%; height: 100%; transform: rotate(0deg); }
+.medidor__arco { transition: stroke-dasharray 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+
+.medidor__centro {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    line-height: 1;
+}
+.medidor__valor { font-size: 1.05rem; font-weight: 700; }
+.medidor__unidade { font-size: 0.55rem; color: var(--texto-terciario); margin-top: 2px; }
+.medidor__rotulo {
+    font-size: 0.55rem;
+    letter-spacing: 0.14em;
+    color: var(--texto-terciario);
+    margin-top: 4px;
+    font-family: var(--fonte-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .radar__varredura, .radar__blip { animation: none !important; }
+}
